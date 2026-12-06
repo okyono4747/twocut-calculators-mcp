@@ -11,7 +11,7 @@ const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Methods
 const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(body, null, 1), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...CORS, ...extra } });
 
 export const MCP_TOOLS = TOOLS.map(t => ({ name: t.name, title: toolTitle(t), description: toolDescription(t), inputSchema: inputSchema(t),
-  annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }));
+  annotations: { title: toolTitle(t), readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }));
 
 function rpc(msg) {
   const { id, method, params } = msg || {};
