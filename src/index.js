@@ -83,6 +83,7 @@ function home(url) {
 <h2>JSON API</h2><pre>GET ${esc(url.origin)}/api/concrete_slab?length=10&amp;width=8&amp;depth=4
 GET ${esc(url.origin)}/api            (list of tools and inputs)</pre>
 <h2>${MCP_TOOLS.length} tools</h2><ul>${rows}</ul>
+<p>Also listed on Glama: <a href="https://glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp">glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp</a></p>
 <p>Source code: <a href="https://github.com/okyono4747/twocut-calculators-mcp">github.com/okyono4747/twocut-calculators-mcp</a> · <a href="/privacy">Privacy policy</a> · Support: <a href="mailto:hello@twocutweb.com">hello@twocutweb.com</a> · Results are estimates; check product labels and local codes.</p></body></html>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', ...CORS } });
 }
