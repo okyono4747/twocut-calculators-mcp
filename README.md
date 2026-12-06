@@ -12,17 +12,103 @@ Ask an agent "how many 80 lb bags of concrete for a 10×8 ft, 4 in slab?" and it
 
 ## Connect
 
-**Claude Code**
+Server address (Streamable HTTP, no authentication, read-only, free):
+
+```
+https://mcp.twocutweb.com/mcp
+```
+
+Pick your client below.
+
+### Claude Code
+
 ```bash
 claude mcp add --transport http twocut https://mcp.twocutweb.com/mcp
 ```
 
-**Claude Desktop / claude.ai** — Settings → Connectors → Add custom connector → `https://mcp.twocutweb.com/mcp`
+### Claude (claude.ai / Claude Desktop)
 
-**Cursor / VS Code / other clients** (`mcp.json`)
-```json
-{ "mcpServers": { "twocut": { "url": "https://mcp.twocutweb.com/mcp" } } }
+- Add it as a custom connector: **Customize → Connectors → + Add → Add custom connector**, enter `https://mcp.twocutweb.com/mcp`, then **Continue** and **Add**. On Team and Enterprise plans an Owner adds custom connectors in **Organization settings → Connectors**.
+
+### ChatGPT
+
+Following [OpenAI's connect guide](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt):
+
+1. Open `chatgpt.com/plugins`, click **+**, then choose **Add custom MCP server**.
+2. Enter a name and a short description.
+3. Under **Connection**, choose a public endpoint and enter the server URL, including `/mcp`: `https://mcp.twocutweb.com/mcp`
+4. Configure authentication (choose no authentication if offered).
+5. Select **I understand and want to continue**, then **Create as a plugin**.
+
+Depending on your account or workspace policy, adding a custom MCP server may not be available.
+
+### Cursor
+
+Deep link (open it on a machine with Cursor installed):
+
 ```
+cursor://anysphere.cursor-deeplink/mcp/install?name=twocut&config=eyJ1cmwiOiJodHRwczovL21jcC50d29jdXR3ZWIuY29tL21jcCJ9
+```
+
+The `config` value is the Base64 encoding of `{"url":"https://mcp.twocutweb.com/mcp"}`.
+
+Or add it by hand to `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "twocut": {
+      "url": "https://mcp.twocutweb.com/mcp"
+    }
+  }
+}
+```
+
+### VS Code (GitHub Copilot)
+
+Add to `.mcp.json` in your workspace, or to `~/.copilot/mcp-config.json` for all workspaces ([VS Code MCP configuration reference](https://code.visualstudio.com/docs/agents/reference/mcp-configuration)):
+
+```json
+{
+  "mcpServers": {
+    "twocut": {
+      "type": "http",
+      "url": "https://mcp.twocutweb.com/mcp",
+      "tools": ["*"]
+    }
+  }
+}
+```
+
+### Local stdio (new in 1.1.0)
+
+Run the server locally instead of using the hosted endpoint. Requires Node.js (tested with Node 18, 20, 22 and 24). It exposes the same 33 tools.
+
+```bash
+git clone https://github.com/okyono4747/twocut-calculators-mcp.git
+cd twocut-calculators-mcp
+node src/stdio.js
+```
+
+Example client configuration (replace the path with your clone's location):
+
+```json
+{
+  "mcpServers": {
+    "twocut": {
+      "command": "node",
+      "args": ["/path/to/twocut-calculators-mcp/src/stdio.js"]
+    }
+  }
+}
+```
+
+### Discovery documents
+
+- Server card: https://mcp.twocutweb.com/mcp/server-card
+- AI catalog: https://mcp.twocutweb.com/.well-known/ai-catalog.json
+- OpenAPI 3.1 spec: https://mcp.twocutweb.com/openapi.json (plain HTTP `GET /api/{tool}`)
+- Glama listing: https://glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp
 
 ## JSON API examples
 
