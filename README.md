@@ -28,11 +28,12 @@ claude mcp add --transport http twocut https://mcp.twocutweb.com/mcp
 
 ### Claude (claude.ai / Claude Desktop)
 
-- Add it as a custom connector: **Customize → Connectors → + Add → Add custom connector**, enter `https://mcp.twocutweb.com/mcp`, then **Continue** and **Add**. On Team and Enterprise plans an Owner adds custom connectors in **Organization settings → Connectors**.
+- Find it in the Claude connector directory (community connector): https://claude.ai/directory/twocut-calculators
+- Or add it as a custom connector: **Customize → Connectors → + Add → Add custom connector** → enter `https://mcp.twocutweb.com/mcp` → **Continue** → check the name → under **Sign-in method**, choose **No sign-in** (change it if Claude picked something else) → **Add**. On Team and Enterprise plans an Owner adds custom connectors in **Organization settings → Connectors**.
 
 ### ChatGPT
 
-Following [OpenAI's connect guide](https://developers.openai.com/apps-sdk/deploy/connect-chatgpt):
+Following [OpenAI's connect guide](https://developers.openai.com/plugins/deploy/connect-chatgpt):
 
 1. Open `chatgpt.com/plugins`, click **+**, then choose **Add custom MCP server**.
 2. Enter a name and a short description.
