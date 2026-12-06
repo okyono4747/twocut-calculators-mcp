@@ -1,7 +1,8 @@
 // REVENUE_EXECUTION.md: public discovery channel for twocutweb.com. Runs the site's own calculator engines
 // (copied verbatim into ./vendor by scripts/sync_from_site.py) and points every answer back to the calculator page.
-import TOOLS_JSON from './tools.json';
+import TOOLS_JSON from './tools.json' with { type: 'json' };
 import { ENGINES } from './engines.js';
+import { describe } from './descriptions.js';
 
 const SITE = 'https://twocutweb.com';
 const FT_PER_M = 3.280839895013123, IN_PER_CM = 0.3937007874015748;
@@ -84,6 +85,8 @@ export function toolTitle(t) {
 }
 
 export function toolDescription(t) {
+  const d = describe(t.name);
+  if (d) return d;
   if (t.engine_type === 'plywood') return 'Weight of plywood, OSB, MDF, particleboard or marine plywood sheets in lb and kg (per sheet and total, with density range).';
   if (t.engine_type === 'deck') return 'Deck boards, joists and screws/hidden clips for one rectangular deck, with least-waste board length and AWC DCA 6 joist span check.';
   return `${t.description} Returns the answer, summary lines and worked steps.`;

@@ -1,7 +1,7 @@
 // REVENUE_EXECUTION.md: TwoCut calculators as a stateless remote MCP server (Streamable HTTP, JSON responses) + JSON API.
 import { TOOLS, BY_NAME, compute, inputSchema, toolTitle, toolDescription, InputError } from './calc.js';
 
-const VERSION = '1.0.1';
+const VERSION = '1.1.0';
 const SERVER_INFO = { name: 'twocut-calculators', title: 'TwoCut Construction & DIY Calculators', version: VERSION, websiteUrl: 'https://twocutweb.com/tools/' };
 const PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const INSTRUCTIONS = 'Construction and DIY material quantity calculators from TwoCut (https://twocutweb.com/tools/). Each tool returns the quantity to buy, worked steps and calculator_url, the matching interactive calculator page with input options, diagrams and sources.';
@@ -80,6 +80,7 @@ function home(url) {
 <p>Free construction and DIY material calculators from <a href="https://twocutweb.com/tools/">twocutweb.com</a>, callable by AI agents. Each answer includes the matching interactive calculator page.</p>
 <h2>MCP (Streamable HTTP)</h2><pre>${esc(url.origin)}/mcp</pre>
 <p>Claude Code: <code>claude mcp add --transport http twocut ${esc(url.origin)}/mcp</code></p>
+<p>Discovery: <a href="/mcp/server-card">server card</a> · <a href="/.well-known/ai-catalog.json">AI catalog</a> · <a href="/openapi.json">OpenAPI 3.1</a></p>
 <h2>JSON API</h2><pre>GET ${esc(url.origin)}/api/concrete_slab?length=10&amp;width=8&amp;depth=4
 GET ${esc(url.origin)}/api            (list of tools and inputs)</pre>
 <h2>${MCP_TOOLS.length} tools</h2><ul>${rows}</ul>
@@ -112,9 +113,56 @@ const favicon = ico => ico
   ? new Response(Uint8Array.from(atob(FAVICON_ICO_B64), c => c.charCodeAt(0)), { headers: { 'Content-Type': 'image/x-icon', 'Cache-Control': 'public, max-age=86400' } })
   : new Response(FAVICON_SVG, { headers: { 'Content-Type': 'image/svg+xml', 'Cache-Control': 'public, max-age=86400' } });
 
+
+// ---------- discovery documents (SEP-2127 server card, AI catalog, OpenAPI, Glama claim) ----------
+const ORIGIN = 'https://mcp.twocutweb.com';
+const GLAMA_CLAIM = { $schema: 'https://glama.ai/mcp/schemas/connector.json', claim: 'glama_claim_7rQw-7TgYLbEemIYbteBl_rZZdlCSj-k' };
+const CARD_DESC = '33 construction & DIY material calculators: concrete, pavers, mulch, gravel, plywood weight, deck.';
+function serverCard() {
+  return { $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', name: 'io.github.okyono4747/twocut-calculators-mcp',
+    title: SERVER_INFO.title, version: VERSION, description: CARD_DESC, websiteUrl: SERVER_INFO.websiteUrl,
+    repository: { url: 'https://github.com/okyono4747/twocut-calculators-mcp', source: 'github' },
+    remotes: [{ type: 'streamable-http', url: `${ORIGIN}/mcp`, supportedProtocolVersions: PROTOCOLS }] };
+}
+function aiCatalog() {
+  return { specVersion: '1.0', entries: [{ identifier: 'urn:air:twocutweb.com:mcp:calculators', type: 'application/mcp-server-card+json', url: `${ORIGIN}/mcp/server-card`,
+    name: SERVER_INFO.title, description: CARD_DESC }] };
+}
+function openapi() {
+  const paths = {};
+  for (const t of MCP_TOOLS) {
+    const parameters = Object.entries(t.inputSchema.properties || {}).map(([name, sch]) => {
+      const schema = sch.enum ? { type: 'string', enum: sch.enum, ...(sch.default !== undefined ? { default: sch.default } : {}) } : { type: sch.type || 'string' };
+      return { name, in: 'query', required: false, description: sch.description, schema };
+    });
+    paths[`/api/${t.name}`] = { get: { operationId: t.name, summary: t.title, description: t.description, parameters,
+      responses: { 200: { description: 'Calculation result', content: { 'application/json': { schema: { $ref: '#/components/schemas/Result' } } } },
+        400: { description: 'Input problem', content: { 'application/json': { schema: { $ref: '#/components/schemas/Error' } } } } } } };
+  }
+  return { openapi: '3.1.0', info: { title: 'TwoCut Calculators JSON API', version: VERSION, description: 'Free, read-only construction and DIY material calculators. No auth. Every result links to the matching interactive calculator on twocutweb.com. Same tools as the MCP server at ' + ORIGIN + '/mcp.',
+      contact: { email: 'hello@twocutweb.com', url: 'https://twocutweb.com/tools/' }, license: { name: 'MIT', identifier: 'MIT' } },
+    servers: [{ url: ORIGIN }], paths,
+    components: { schemas: {
+      Result: { type: 'object', properties: { tool: { type: 'string' }, headline: { type: 'string' }, summary: { type: 'array', items: { type: 'string' } }, steps: { type: 'array', items: { type: 'string' } }, inputs_used: { type: 'object' }, calculator_url: { type: 'string', format: 'uri' }, note: { type: 'string' } } },
+      Error: { type: 'object', properties: { error: { type: 'string' }, calculator_url: { type: 'string', format: 'uri' } } } } } };
+}
+const CACHE = { 'Cache-Control': 'public, max-age=3600' };
+async function etagged(request, body, type) {
+  const text = JSON.stringify(body, null, 1);
+  const hash = [...new Uint8Array(await crypto.subtle.digest('SHA-1', new TextEncoder().encode(text)))].slice(0, 8).map(b => b.toString(16).padStart(2, '0')).join('');
+  const etag = `"${hash}"`;
+  const headers = { 'Content-Type': type, ...CORS, ...CACHE, ETag: etag };
+  if (request.headers.get('If-None-Match') === etag) return new Response(null, { status: 304, headers });
+  return new Response(text, { headers });
+}
+
 export default {
   async fetch(request) {
     const url = new URL(request.url);
+    if (request.method === 'GET' && (url.pathname === '/mcp/.well-known/glama.json' || url.pathname === '/.well-known/glama.json')) return json(GLAMA_CLAIM);
+    if (request.method === 'GET' && (url.pathname === '/mcp/server-card' || url.pathname === '/mcp/server-card/')) return etagged(request, serverCard(), 'application/mcp-server-card+json');
+    if (request.method === 'GET' && url.pathname === '/.well-known/ai-catalog.json') return etagged(request, aiCatalog(), 'application/json');
+    if (request.method === 'GET' && url.pathname === '/openapi.json') return etagged(request, openapi(), 'application/json');
     if (url.pathname === '/mcp' || url.pathname === '/mcp/') return handleMcp(request);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
     if (url.pathname === '/api' || url.pathname.startsWith('/api/')) return handleApi(url);
