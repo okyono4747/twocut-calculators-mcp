@@ -1,0 +1,237 @@
+{
+ "base": "https://mcp.twocutweb.com",
+ "at": "2026-12-06T12:56:55.180Z",
+ "summary": {
+  "concrete_slab": {
+   "pass": 25,
+   "fail": 0,
+   "engine": 4,
+   "golden": 20,
+   "fails": []
+  },
+  "paver_patio": {
+   "pass": 31,
+   "fail": 0,
+   "engine": 5,
+   "golden": 25,
+   "fails": []
+  },
+  "mulch": {
+   "pass": 27,
+   "fail": 0,
+   "engine": 3,
+   "golden": 23,
+   "fails": []
+  },
+  "gravel": {
+   "pass": 18,
+   "fail": 0,
+   "engine": 3,
+   "golden": 14,
+   "fails": []
+  },
+  "topsoil": {
+   "pass": 12,
+   "fail": 0,
+   "engine": 3,
+   "golden": 8,
+   "fails": []
+  },
+  "brick_wall": {
+   "pass": 25,
+   "fail": 0,
+   "engine": 4,
+   "golden": 20,
+   "fails": []
+  },
+  "roofing_shingles": {
+   "pass": 30,
+   "fail": 0,
+   "engine": 3,
+   "golden": 26,
+   "fails": []
+  },
+  "post_hole_concrete": {
+   "pass": 16,
+   "fail": 0,
+   "engine": 3,
+   "golden": 12,
+   "fails": []
+  },
+  "concrete_block_wall": {
+   "pass": 24,
+   "fail": 0,
+   "engine": 9,
+   "golden": 14,
+   "fails": []
+  },
+  "retaining_wall_blocks": {
+   "pass": 12,
+   "fail": 0,
+   "engine": 3,
+   "golden": 8,
+   "fails": []
+  },
+  "drywall_sheets": {
+   "pass": 37,
+   "fail": 0,
+   "engine": 10,
+   "golden": 26,
+   "fails": []
+  },
+  "paint_gallons": {
+   "pass": 27,
+   "fail": 0,
+   "engine": 6,
+   "golden": 20,
+   "fails": []
+  },
+  "flooring_cartons": {
+   "pass": 30,
+   "fail": 0,
+   "engine": 13,
+   "golden": 16,
+   "fails": []
+  },
+  "insulation_batts": {
+   "pass": 12,
+   "fail": 0,
+   "engine": 3,
+   "golden": 8,
+   "fails": []
+  },
+  "tile_count": {
+   "pass": 18,
+   "fail": 0,
+   "engine": 3,
+   "golden": 14,
+   "fails": []
+  },
+  "stair_stringer": {
+   "pass": 12,
+   "fail": 0,
+   "engine": 3,
+   "golden": 8,
+   "fails": []
+  },
+  "sod_rolls": {
+   "pass": 27,
+   "fail": 0,
+   "engine": 12,
+   "golden": 14,
+   "fails": []
+  },
+  "board_feet": {
+   "pass": 25,
+   "fail": 0,
+   "engine": 8,
+   "golden": 16,
+   "fails": []
+  },
+  "wall_studs": {
+   "pass": 24,
+   "fail": 0,
+   "engine": 7,
+   "golden": 16,
+   "fails": []
+  },
+  "rebar_grid": {
+   "pass": 12,
+   "fail": 0,
+   "engine": 3,
+   "golden": 8,
+   "fails": []
+  },
+  "cabinet_door_cut_list": {
+   "pass": 11,
+   "fail": 0,
+   "engine": 4,
+   "golden": 6,
+   "fails": []
+  },
+  "chain_link_fence": {
+   "pass": 11,
+   "fail": 0,
+   "engine": 3,
+   "golden": 7,
+   "fails": []
+  },
+  "curtain_fabric": {
+   "pass": 19,
+   "fail": 0,
+   "engine": 3,
+   "golden": 15,
+   "fails": []
+  },
+  "drop_ceiling_grid": {
+   "pass": 19,
+   "fail": 0,
+   "engine": 3,
+   "golden": 15,
+   "fails": []
+  },
+  "french_drain": {
+   "pass": 27,
+   "fail": 0,
+   "engine": 6,
+   "golden": 20,
+   "fails": []
+  },
+  "carpet_roll": {
+   "pass": 18,
+   "fail": 0,
+   "engine": 3,
+   "golden": 14,
+   "fails": []
+  },
+  "caulk_cartridges": {
+   "pass": 29,
+   "fail": 0,
+   "engine": 11,
+   "golden": 17,
+   "fails": []
+  },
+  "grout": {
+   "pass": 23,
+   "fail": 0,
+   "engine": 4,
+   "golden": 18,
+   "fails": []
+  },
+  "metal_roof_panels": {
+   "pass": 28,
+   "fail": 0,
+   "engine": 4,
+   "golden": 23,
+   "fails": []
+  },
+  "self_leveling_underlayment": {
+   "pass": 18,
+   "fail": 0,
+   "engine": 3,
+   "golden": 14,
+   "fails": []
+  },
+  "thinset_mortar": {
+   "pass": 29,
+   "fail": 0,
+   "engine": 11,
+   "golden": 17,
+   "fails": []
+  },
+  "plywood": {
+   "pass": 191,
+   "fail": 0,
+   "engine": 4,
+   "golden": 183,
+   "fails": []
+  },
+  "deck": {
+   "pass": 13,
+   "fail": 0,
+   "engine": 4,
+   "golden": 8,
+   "fails": []
+  }
+ }
+}

@@ -1,0 +1,5108 @@
+[
+ {
+  "name": "concrete_slab",
+  "slug": "concrete-slab-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "concrete",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Concrete Slab Bag Calculator",
+  "description": "Concrete slab volume (ft³/yd³) and bags of bagged concrete mix to buy, rectangle or round slab.",
+  "url": "https://twocutweb.com/tools/concrete-slab-calculator/",
+  "fields": [
+   {
+    "key": "shape",
+    "kind": "",
+    "zero": true,
+    "label": "Shape",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Rectangle (slab, pad or footing)"
+     },
+     {
+      "value": "1",
+      "label": "Round slab"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Slab length",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Slab width",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "diameter",
+    "kind": "ft",
+    "zero": false,
+    "label": "Slab diameter",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "depth",
+    "kind": "in",
+    "zero": false,
+    "label": "Slab thickness",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for waste",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_yield",
+    "kind": "cuft",
+    "zero": false,
+    "label": "Yield per bag",
+    "type": "number",
+    "default": "0.6",
+    "unit_us": "ft³",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "mix_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Ready-mix price per yd³ (your quote)",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "delivery",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Ready-mix delivery or short-load fee",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "paver_patio",
+  "slug": "paver-patio-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "paver",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Paver Patio Pack Calculator",
+  "description": "Pavers, packs, gravel base, bedding sand and edge restraint for a rectangular, round or L-shaped patio.",
+  "url": "https://twocutweb.com/tools/paver-patio-calculator/",
+  "fields": [
+   {
+    "key": "shape",
+    "kind": "",
+    "zero": true,
+    "label": "Patio shape",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Rectangle"
+     },
+     {
+      "value": "1",
+      "label": "Circle"
+     },
+     {
+      "value": "2",
+      "label": "L-shape (two rectangles)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Patio length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Patio width",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "diameter",
+    "kind": "ft",
+    "zero": false,
+    "label": "Circle diameter",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_2",
+    "kind": "ft",
+    "zero": false,
+    "label": "Second rectangle length",
+    "type": "number",
+    "default": "6",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_2",
+    "kind": "ft",
+    "zero": false,
+    "label": "Second rectangle width",
+    "type": "number",
+    "default": "4",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "paver_length",
+    "kind": "in",
+    "zero": false,
+    "label": "Actual paver length",
+    "type": "number",
+    "default": "8",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "paver_width",
+    "kind": "in",
+    "zero": false,
+    "label": "Actual paver width",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "joint",
+    "kind": "in",
+    "zero": true,
+    "label": "Planned joint width",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts",
+    "type": "number",
+    "default": "8",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "per_pack",
+    "kind": "count",
+    "zero": false,
+    "label": "Pavers per pack",
+    "type": "number",
+    "default": "50",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "base_depth",
+    "kind": "in",
+    "zero": true,
+    "label": "Gravel base depth",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "sand_depth",
+    "kind": "in",
+    "zero": true,
+    "label": "Bedding sand depth",
+    "type": "number",
+    "default": "1",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "base_density",
+    "kind": "density",
+    "zero": false,
+    "label": "Base gravel density (from your supplier)",
+    "type": "number",
+    "default": "1.4",
+    "unit_us": "US ton/yd³",
+    "unit_metric": ""
+   },
+   {
+    "key": "joint_sand_cov",
+    "kind": "sqft",
+    "zero": true,
+    "opt": true,
+    "label": "Joint sand coverage per bag (from the label)",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "paver_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per paver",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "base_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Base gravel price per US ton",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "edging_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Edge restraint price per ft",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "mulch",
+  "slug": "mulch-bag-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "mulch",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Mulch Bag Calculator",
+  "description": "Bags of mulch for a bed of given size and depth.",
+  "url": "https://twocutweb.com/tools/mulch-bag-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Bed length",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Bed width",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "direct_area",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Bed area, if you already know it (0 = use length × width)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "depth",
+    "kind": "in",
+    "zero": false,
+    "label": "Finished depth",
+    "type": "number",
+    "default": "3",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for settling",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_volume",
+    "kind": "cuft",
+    "zero": false,
+    "label": "Volume per bag",
+    "type": "number",
+    "default": "2",
+    "unit_us": "ft³",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "bulk_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Bulk price per yd³ (your quote)",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "delivery",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Bulk delivery fee",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "gravel",
+  "slug": "gravel-tonnage-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "gravel",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Gravel Tonnage Calculator",
+  "description": "Gravel volume and tons for an area and depth.",
+  "url": "https://twocutweb.com/tools/gravel-tonnage-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Area length",
+    "type": "number",
+    "default": "30",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Area width",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "depth",
+    "kind": "in",
+    "zero": false,
+    "label": "Compacted depth",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "density",
+    "kind": "density",
+    "zero": false,
+    "label": "Supplier bulk density",
+    "type": "number",
+    "default": "1.4",
+    "unit_us": "US ton/yd³",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for grading",
+    "type": "number",
+    "default": "8",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "purchase_step",
+    "kind": "ton",
+    "zero": false,
+    "label": "Delivery increment",
+    "type": "number",
+    "default": "0.5",
+    "unit_us": "US ton",
+    "unit_metric": ""
+   },
+   {
+    "key": "ton_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per US ton (your quote)",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "yd_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per yd³ (if quoted by volume)",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "delivery",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Delivery fee",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "topsoil",
+  "slug": "topsoil-cubic-yard-calculator",
+  "engine": "engine_b0075cf7e12a.cjs",
+  "engine_type": "a",
+  "engine_id": "topsoil-cubic-yard",
+  "source_sha256": "b0075cf7e12a055cc531d3c4eaabd1f8afa3e61e6772473a13898456997d8c5a",
+  "title": "Topsoil Cubic Yard and Bag Calculator",
+  "description": "Topsoil cubic yards for an area and depth, with optional bulk price.",
+  "url": "https://twocutweb.com/tools/topsoil-cubic-yard-calculator/",
+  "fields": [
+   {
+    "key": "area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Garden or soil-layer area",
+    "type": "number",
+    "default": "200",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "depth",
+    "kind": "in",
+    "zero": false,
+    "label": "Planned layer depth",
+    "type": "number",
+    "default": "6",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for handling or settlement",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_volume",
+    "kind": "cuft",
+    "zero": false,
+    "label": "Volume per bag",
+    "type": "number",
+    "default": "1.5",
+    "unit_us": "ft³",
+    "unit_metric": ""
+   },
+   {
+    "key": "bulk_step",
+    "kind": "cuft",
+    "zero": false,
+    "label": "Bulk sold in steps of",
+    "type": "number",
+    "default": "13.5",
+    "unit_us": "ft³",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_price",
+    "kind": "count",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag (USD)",
+    "type": "number",
+    "default": "",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "bulk_price",
+    "kind": "count",
+    "zero": true,
+    "opt": true,
+    "label": "Bulk quote (USD per yd³; per m³ in metric)",
+    "type": "number",
+    "default": "",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "delivery",
+    "kind": "count",
+    "zero": true,
+    "opt": true,
+    "label": "Bulk delivery charge (USD)",
+    "type": "number",
+    "default": "",
+    "unit_us": "",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "brick_wall",
+  "slug": "brick-wall-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "brick-wall",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Brick Wall and Mortar Bag Calculator",
+  "description": "Bricks for a wall area, by brick size and mortar joint.",
+  "url": "https://twocutweb.com/tools/brick-wall-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall length",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall height",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "openings",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Combined door and window openings",
+    "type": "number",
+    "default": "16",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "wythes",
+    "kind": "",
+    "zero": true,
+    "label": "Wall thickness",
+    "type": "select",
+    "default": "1",
+    "options": [
+     {
+      "value": "1",
+      "label": "One wythe (single brick layer)"
+     },
+     {
+      "value": "2",
+      "label": "Two wythes (double brick wall)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "brick_length",
+    "kind": "in",
+    "zero": false,
+    "label": "Actual brick face length",
+    "type": "number",
+    "default": "7.625",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "brick_height",
+    "kind": "in",
+    "zero": false,
+    "label": "Actual brick face height",
+    "type": "number",
+    "default": "2.25",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "joint",
+    "kind": "in",
+    "zero": true,
+    "label": "Head and bed joint width",
+    "type": "number",
+    "default": "0.375",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra bricks for cuts and breakage",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "bricks_per_bag",
+    "kind": "count",
+    "zero": false,
+    "label": "Bricks laid per mortar bag",
+    "type": "number",
+    "default": "37",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "brick_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per brick",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "mortar_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per mortar bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "roofing_shingles",
+  "slug": "roofing-shingle-bundle-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "roofing",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Roofing Shingle Bundle Calculator",
+  "description": "Roofing squares and shingle bundles for a roof area.",
+  "url": "https://twocutweb.com/tools/roofing-shingle-bundle-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Projected roof length",
+    "type": "number",
+    "default": "40",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Projected roof width",
+    "type": "number",
+    "default": "30",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "pitch",
+    "kind": "count",
+    "zero": true,
+    "label": "Roof rise per 12 run",
+    "type": "number",
+    "default": "6",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts",
+    "type": "number",
+    "default": "12",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "bundle_coverage",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Coverage per bundle",
+    "type": "number",
+    "default": "33.3",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "post_hole_concrete",
+  "slug": "post-hole-concrete-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "post-hole-concrete",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Post Hole Concrete Bag Calculator",
+  "description": "Concrete bags to set fence or deck posts in holes.",
+  "url": "https://twocutweb.com/tools/post-hole-concrete-calculator/",
+  "fields": [
+   {
+    "key": "diameter",
+    "kind": "in",
+    "zero": false,
+    "label": "Round hole diameter",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "depth",
+    "kind": "in",
+    "zero": false,
+    "label": "Concrete-filled hole depth",
+    "type": "number",
+    "default": "24",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "post_width",
+    "kind": "in",
+    "zero": false,
+    "label": "Post actual width",
+    "type": "number",
+    "default": "3.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "post_depth",
+    "kind": "in",
+    "zero": false,
+    "label": "Post actual depth",
+    "type": "number",
+    "default": "3.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "embedment",
+    "kind": "in",
+    "zero": false,
+    "label": "Post length inside concrete",
+    "type": "number",
+    "default": "24",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "holes",
+    "kind": "count",
+    "zero": false,
+    "label": "Number of holes",
+    "type": "number",
+    "default": "4",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_weight",
+    "kind": "count",
+    "zero": false,
+    "label": "QUIKRETE 1101 bag weight (lb)",
+    "type": "number",
+    "default": "80",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for waste",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "concrete_block_wall",
+  "slug": "concrete-block-wall-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "concrete-block-wall",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Concrete Block Wall and Mortar Bag Calculator",
+  "description": "Concrete (CMU) blocks for a wall.",
+  "url": "https://twocutweb.com/tools/concrete-block-wall-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall length",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall height",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "openings",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Total opening area",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "block_size",
+    "kind": "",
+    "zero": true,
+    "label": "Block width (nominal, 8 × 16 in face)",
+    "type": "select",
+    "default": "8",
+    "options": [
+     {
+      "value": "6",
+      "label": "6 in (6 × 8 × 16)"
+     },
+     {
+      "value": "8",
+      "label": "8 in (8 × 8 × 16)"
+     },
+     {
+      "value": "10",
+      "label": "10 in (10 × 8 × 16)"
+     },
+     {
+      "value": "12",
+      "label": "12 in (12 × 8 × 16)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra blocks for cuts and breakage",
+    "type": "number",
+    "default": "5",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "blocks_per_bag",
+    "kind": "count",
+    "zero": false,
+    "label": "Blocks laid per mortar bag (label yield)",
+    "type": "number",
+    "default": "13",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "mortar_waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Additional mortar allowance",
+    "type": "number",
+    "default": "0",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "fill_pct",
+    "kind": "",
+    "zero": true,
+    "label": "Cores to fill with concrete (% of blocks)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "bond_courses",
+    "kind": "",
+    "zero": true,
+    "label": "Bond-beam courses (filled, full wall length)",
+    "type": "number",
+    "default": "1",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "fill_bag",
+    "kind": "",
+    "zero": true,
+    "label": "Concrete bag for the fill",
+    "type": "select",
+    "default": "80",
+    "options": [
+     {
+      "value": "80",
+      "label": "80 lb (0.60 ft³)"
+     },
+     {
+      "value": "60",
+      "label": "60 lb (0.45 ft³)"
+     },
+     {
+      "value": "50",
+      "label": "50 lb (0.375 ft³)"
+     },
+     {
+      "value": "40",
+      "label": "40 lb (0.30 ft³)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "block_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per block",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "mortar_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per mortar bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "fill_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per concrete bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "retaining_wall_blocks",
+  "slug": "retaining-wall-block-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "retaining-wall",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Retaining Wall Block and Pallet Calculator",
+  "description": "Retaining wall blocks for a wall.",
+  "url": "https://twocutweb.com/tools/retaining-wall-block-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall length",
+    "type": "number",
+    "default": "40",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Exposed wall height",
+    "type": "number",
+    "default": "3",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "bury",
+    "kind": "in",
+    "zero": true,
+    "label": "Buried depth of the first course (about 1 in per ft of wall height)",
+    "type": "number",
+    "default": "3",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "block_length",
+    "kind": "in",
+    "zero": false,
+    "label": "Installed block length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "block_height",
+    "kind": "in",
+    "zero": false,
+    "label": "Installed block height",
+    "type": "number",
+    "default": "6",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "cap_length",
+    "kind": "in",
+    "zero": true,
+    "label": "Cap unit length (0 = no caps)",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts",
+    "type": "number",
+    "default": "5",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "blocks_per_pallet",
+    "kind": "count",
+    "zero": false,
+    "label": "Blocks per pallet",
+    "type": "number",
+    "default": "72",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "base_width",
+    "kind": "in",
+    "zero": true,
+    "label": "Base trench width",
+    "type": "number",
+    "default": "24",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "base_depth",
+    "kind": "in",
+    "zero": true,
+    "label": "Gravel base depth",
+    "type": "number",
+    "default": "6",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "drain_width",
+    "kind": "in",
+    "zero": true,
+    "label": "Drainage gravel behind the block",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "rock_density",
+    "kind": "density",
+    "zero": false,
+    "label": "Gravel density (from your supplier)",
+    "type": "number",
+    "default": "1.4",
+    "unit_us": "US ton/yd³",
+    "unit_metric": ""
+   },
+   {
+    "key": "block_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per block",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "cap_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per cap",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "rock_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Gravel price per US ton",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "drywall_sheets",
+  "slug": "drywall-sheet-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "drywall",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Drywall Sheet and Pack Calculator",
+  "description": "Drywall sheets for walls or a whole room.",
+  "url": "https://twocutweb.com/tools/drywall-sheet-calculator/",
+  "fields": [
+   {
+    "key": "mode",
+    "kind": "",
+    "zero": true,
+    "label": "What to cover",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Walls (enter the total wall length)"
+     },
+     {
+      "value": "1",
+      "label": "Whole room (walls, ceiling optional)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Total wall length",
+    "type": "number",
+    "default": "24",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "room_length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "room_width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "ceiling",
+    "kind": "",
+    "zero": true,
+    "label": "Ceiling",
+    "type": "select",
+    "default": "1",
+    "options": [
+     {
+      "value": "1",
+      "label": "Include the ceiling"
+     },
+     {
+      "value": "0",
+      "label": "Walls only"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall height",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "openings",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Other openings (or all of them, as one area)",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "doors",
+    "kind": "",
+    "zero": true,
+    "label": "Doors",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "door_area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Area of each door",
+    "type": "number",
+    "default": "21",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "windows",
+    "kind": "",
+    "zero": true,
+    "label": "Windows",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "window_area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Area of each window",
+    "type": "number",
+    "default": "15",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "sheet_size",
+    "kind": "",
+    "zero": true,
+    "label": "Sheet size",
+    "type": "select",
+    "default": "1",
+    "options": [
+     {
+      "value": "0",
+      "label": "Custom (type the sizes below)"
+     },
+     {
+      "value": "1",
+      "label": "4 × 8 ft"
+     },
+     {
+      "value": "2",
+      "label": "4 × 9 ft"
+     },
+     {
+      "value": "3",
+      "label": "4 × 10 ft"
+     },
+     {
+      "value": "4",
+      "label": "4 × 12 ft"
+     },
+     {
+      "value": "5",
+      "label": "54 in × 12 ft"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "sheet_width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Sheet width",
+    "type": "number",
+    "default": "4",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "sheet_height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Sheet length",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "per_pack",
+    "kind": "count",
+    "zero": false,
+    "label": "Sheets per purchasable pack",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "screws_per_sheet",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Screws per sheet (your spacing)",
+    "type": "number",
+    "default": "32",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "mud_cov",
+    "kind": "sqft",
+    "zero": true,
+    "opt": true,
+    "label": "Joint compound coverage per bucket (from the label)",
+    "type": "number",
+    "default": "500",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "tape_cov",
+    "kind": "sqft",
+    "zero": true,
+    "opt": true,
+    "label": "Board area one roll of tape covers (from the label)",
+    "type": "number",
+    "default": "675",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "sheet_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per sheet",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "mud_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bucket of compound",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "tape_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per roll of tape",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "paint_gallons",
+  "slug": "paint-gallon-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "paint",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Wall Paint Can Calculator",
+  "description": "Gallons of paint for walls or a room.",
+  "url": "https://twocutweb.com/tools/paint-gallon-calculator/",
+  "fields": [
+   {
+    "key": "mode",
+    "kind": "",
+    "zero": true,
+    "label": "What to paint",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Walls (enter the total wall length)"
+     },
+     {
+      "value": "1",
+      "label": "Whole room, ceiling optional"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Total wall length",
+    "type": "number",
+    "default": "30",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "room_length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "room_width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "ceiling",
+    "kind": "",
+    "zero": true,
+    "label": "Ceiling",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Walls only"
+     },
+     {
+      "value": "1",
+      "label": "Ceiling in the same paint"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall height",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "openings",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Doors and windows",
+    "type": "number",
+    "default": "40",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "doors",
+    "kind": "",
+    "zero": true,
+    "label": "Doors",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "door_area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Area of each door",
+    "type": "number",
+    "default": "21",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "windows",
+    "kind": "",
+    "zero": true,
+    "label": "Windows",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "window_area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Area of each window",
+    "type": "number",
+    "default": "15",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "coats",
+    "kind": "count",
+    "zero": false,
+    "label": "Number of coats",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "coverage",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Coverage per US gallon",
+    "type": "number",
+    "default": "350",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for touch-ups",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "can_size",
+    "kind": "count",
+    "zero": false,
+    "label": "US gallons per can",
+    "type": "number",
+    "default": "1",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "primer",
+    "kind": "",
+    "zero": true,
+    "label": "Primer",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "No primer"
+     },
+     {
+      "value": "1",
+      "label": "One coat of primer (same coverage)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "can_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per can of paint",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "primer_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per can of primer",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "flooring_cartons",
+  "slug": "flooring-carton-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "flooring",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Flooring Carton Calculator",
+  "description": "Flooring cartons/boxes for one or more rooms.",
+  "url": "https://twocutweb.com/tools/flooring-carton-calculator/",
+  "fields": [
+   {
+    "key": "rooms",
+    "kind": "",
+    "zero": true,
+    "label": "Rooms or areas",
+    "type": "select",
+    "default": "1",
+    "options": [
+     {
+      "value": "1",
+      "label": "1 room"
+     },
+     {
+      "value": "2",
+      "label": "2 rooms"
+     },
+     {
+      "value": "3",
+      "label": "3 rooms"
+     },
+     {
+      "value": "4",
+      "label": "4 rooms"
+     },
+     {
+      "value": "5",
+      "label": "5 rooms"
+     },
+     {
+      "value": "6",
+      "label": "6 rooms"
+     },
+     {
+      "value": "7",
+      "label": "7 rooms"
+     },
+     {
+      "value": "8",
+      "label": "8 rooms"
+     },
+     {
+      "value": "9",
+      "label": "9 rooms"
+     },
+     {
+      "value": "10",
+      "label": "10 rooms"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room length",
+    "type": "number",
+    "default": "15",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_2",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 2 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_2",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 2 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_3",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 3 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_3",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 3 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_4",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 4 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_4",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 4 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_5",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 5 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_5",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 5 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_6",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 6 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_6",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 6 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_7",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 7 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_7",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 7 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_8",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 8 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_8",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 8 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_9",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 9 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_9",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 9 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_10",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 10 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_10",
+    "kind": "ft",
+    "zero": true,
+    "label": "Room 10 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "layout",
+    "kind": "",
+    "zero": true,
+    "label": "Layout",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Straight (uses the extra above)"
+     },
+     {
+      "value": "1",
+      "label": "Diagonal (uses the diagonal extra)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "diag_waste",
+    "kind": "",
+    "zero": true,
+    "label": "Extra for a diagonal layout",
+    "type": "number",
+    "default": "15",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "carton_coverage",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Coverage per carton",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "door_width",
+    "kind": "ft",
+    "zero": true,
+    "label": "Doorway widths to leave out of the trim",
+    "type": "number",
+    "default": "3",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "underlay_cov",
+    "kind": "sqft",
+    "zero": true,
+    "opt": true,
+    "label": "Underlayment coverage per roll (from the label)",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "carton_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per carton",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "underlay_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per underlayment roll",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "trim_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Trim price per ft",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "insulation_batts",
+  "slug": "insulation-batt-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "insulation",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Insulation Batt Pack Calculator",
+  "description": "Insulation batts for a wall or ceiling area.",
+  "url": "https://twocutweb.com/tools/insulation-batt-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall length",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "height",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall height",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "stud_spacing",
+    "kind": "in",
+    "zero": false,
+    "label": "Stud spacing on center",
+    "type": "number",
+    "default": "16",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "batt_length",
+    "kind": "in",
+    "zero": false,
+    "label": "Batt length",
+    "type": "number",
+    "default": "93",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts",
+    "type": "number",
+    "default": "5",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "batts_per_pack",
+    "kind": "count",
+    "zero": false,
+    "label": "Batts per pack",
+    "type": "number",
+    "default": "11",
+    "unit_us": "",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "tile_count",
+  "slug": "tile-count-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "tile-count",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Tile Count and Box Calculator",
+  "description": "Tiles and boxes for an area, straight or diagonal layout.",
+  "url": "https://twocutweb.com/tools/tile-count-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": true,
+    "label": "Field length (ignored when area is entered)",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": true,
+    "label": "Field width (ignored when area is entered)",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "direct_area",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Odd-shaped room: total area (leave 0 to use length × width)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "tile_length",
+    "kind": "in",
+    "zero": false,
+    "label": "Actual tile length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "tile_width",
+    "kind": "in",
+    "zero": false,
+    "label": "Actual tile width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "joint",
+    "kind": "in",
+    "zero": true,
+    "label": "Joint width",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "layout",
+    "kind": "count",
+    "zero": true,
+    "label": "Layout",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Straight layout allowance",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "diagonal_waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Diagonal layout allowance",
+    "type": "number",
+    "default": "15",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "per_box",
+    "kind": "count",
+    "zero": true,
+    "label": "Tiles per box (0 uses coverage)",
+    "type": "number",
+    "default": "10",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "box_area",
+    "kind": "sqft",
+    "zero": true,
+    "label": "Tile-face coverage per box (used when count is 0)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "grout_cov",
+    "kind": "sqft",
+    "zero": true,
+    "opt": true,
+    "label": "Grout coverage per bag (from the label, for your tile and joint)",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "thinset_cov",
+    "kind": "sqft",
+    "zero": true,
+    "opt": true,
+    "label": "Thinset coverage per bag (from the label, for your trowel)",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "box_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per box",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "grout_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag of grout",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "thinset_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag of thinset",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "stair_stringer",
+  "slug": "stair-stringer-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "stair-stringer",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Stair Rise, Run and Stringer Geometry Calculator",
+  "description": "Stair rise/run, step count and stringer length.",
+  "url": "https://twocutweb.com/tools/stair-stringer-calculator/",
+  "fields": [
+   {
+    "key": "total_rise",
+    "kind": "in",
+    "zero": false,
+    "label": "Finished floor-to-floor rise",
+    "type": "number",
+    "default": "108",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "max_rise",
+    "kind": "in",
+    "zero": false,
+    "label": "Target maximum individual rise",
+    "type": "number",
+    "default": "7.75",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "tread_run",
+    "kind": "in",
+    "zero": false,
+    "label": "Individual tread depth (run)",
+    "type": "number",
+    "default": "10",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "riser_count",
+    "kind": "",
+    "zero": true,
+    "label": "Number of risers (0 = work it out from the maximum rise)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "stair_width",
+    "kind": "in",
+    "zero": false,
+    "label": "Stair width",
+    "type": "number",
+    "default": "36",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "stringer_spacing",
+    "kind": "in",
+    "zero": false,
+    "label": "Maximum stringer spacing",
+    "type": "number",
+    "default": "16",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "floor_depth",
+    "kind": "in",
+    "zero": true,
+    "label": "Upper floor depth at the opening (joist + subfloor)",
+    "type": "number",
+    "default": "10",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "run_limit",
+    "kind": "in",
+    "zero": true,
+    "label": "Floor space available for the run (0 = no limit)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "board_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per stringer board",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "sod_rolls",
+  "slug": "sod-roll-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "sod-roll",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Sod Roll and Pallet Calculator",
+  "description": "Sod rolls and pallets for lawn zones.",
+  "url": "https://twocutweb.com/tools/sod-roll-calculator/",
+  "fields": [
+   {
+    "key": "zones",
+    "kind": "",
+    "zero": true,
+    "label": "Zones",
+    "type": "select",
+    "default": "3",
+    "options": [
+     {
+      "value": "1",
+      "label": "1 zone"
+     },
+     {
+      "value": "2",
+      "label": "2 zones"
+     },
+     {
+      "value": "3",
+      "label": "3 zones"
+     },
+     {
+      "value": "4",
+      "label": "4 zones"
+     },
+     {
+      "value": "5",
+      "label": "5 zones"
+     },
+     {
+      "value": "6",
+      "label": "6 zones"
+     },
+     {
+      "value": "7",
+      "label": "7 zones"
+     },
+     {
+      "value": "8",
+      "label": "8 zones"
+     },
+     {
+      "value": "9",
+      "label": "9 zones"
+     },
+     {
+      "value": "10",
+      "label": "10 zones"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Zone 1 length",
+    "type": "number",
+    "default": "20",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Zone 1 width",
+    "type": "number",
+    "default": "30",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_2",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 2 length (0 if unused)",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_2",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 2 width (0 if unused)",
+    "type": "number",
+    "default": "15",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_3",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 3 length (0 if unused)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_3",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 3 width (0 if unused)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_4",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 4 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_4",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 4 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_5",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 5 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_5",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 5 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_6",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 6 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_6",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 6 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_7",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 7 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_7",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 7 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_8",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 8 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_8",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 8 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_9",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 9 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_9",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 9 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_10",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 10 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_10",
+    "kind": "ft",
+    "zero": true,
+    "label": "Zone 10 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cuts and handling",
+    "type": "number",
+    "default": "5",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "roll_area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Coverage per roll",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "pallet_area",
+    "kind": "sqft",
+    "zero": false,
+    "label": "Coverage per pallet",
+    "type": "number",
+    "default": "500",
+    "unit_us": "ft²",
+    "unit_metric": ""
+   },
+   {
+    "key": "roll_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per roll",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "pallet_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per pallet",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "board_feet",
+  "slug": "board-foot-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "board-foot",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Board Foot Lumber Calculator",
+  "description": "Board feet of lumber for one or more rows of boards.",
+  "url": "https://twocutweb.com/tools/board-foot-calculator/",
+  "fields": [
+   {
+    "key": "rows",
+    "kind": "",
+    "zero": true,
+    "label": "Board sizes on this list",
+    "type": "select",
+    "default": "1",
+    "options": [
+     {
+      "value": "1",
+      "label": "1 size"
+     },
+     {
+      "value": "2",
+      "label": "2 sizes"
+     },
+     {
+      "value": "3",
+      "label": "3 sizes"
+     },
+     {
+      "value": "4",
+      "label": "4 sizes"
+     },
+     {
+      "value": "5",
+      "label": "5 sizes"
+     },
+     {
+      "value": "6",
+      "label": "6 sizes"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "thickness",
+    "kind": "in",
+    "zero": false,
+    "label": "Board thickness",
+    "type": "number",
+    "default": "1.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "in",
+    "zero": false,
+    "label": "Board width",
+    "type": "number",
+    "default": "5.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Board length",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "quantity",
+    "kind": "count",
+    "zero": false,
+    "label": "Number of boards",
+    "type": "number",
+    "default": "4",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "thickness_2",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 2 thickness",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_2",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 2 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_2",
+    "kind": "ft",
+    "zero": true,
+    "label": "Size 2 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "quantity_2",
+    "kind": "",
+    "zero": true,
+    "label": "Size 2 boards",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "thickness_3",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 3 thickness",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_3",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 3 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_3",
+    "kind": "ft",
+    "zero": true,
+    "label": "Size 3 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "quantity_3",
+    "kind": "",
+    "zero": true,
+    "label": "Size 3 boards",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "thickness_4",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 4 thickness",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_4",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 4 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_4",
+    "kind": "ft",
+    "zero": true,
+    "label": "Size 4 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "quantity_4",
+    "kind": "",
+    "zero": true,
+    "label": "Size 4 boards",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "thickness_5",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 5 thickness",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_5",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 5 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_5",
+    "kind": "ft",
+    "zero": true,
+    "label": "Size 5 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "quantity_5",
+    "kind": "",
+    "zero": true,
+    "label": "Size 5 boards",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "thickness_6",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 6 thickness",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "width_6",
+    "kind": "in",
+    "zero": true,
+    "label": "Size 6 width",
+    "type": "number",
+    "default": "0",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "length_6",
+    "kind": "ft",
+    "zero": true,
+    "label": "Size 6 length",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "quantity_6",
+    "kind": "",
+    "zero": true,
+    "label": "Size 6 boards",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "price",
+    "kind": "count",
+    "zero": true,
+    "label": "Price per board foot (USD)",
+    "type": "number",
+    "default": "3",
+    "unit_us": "",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "wall_studs",
+  "slug": "wall-stud-framing-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "wall-stud-framing",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Wall Stud Framing Calculator",
+  "description": "Studs and plates for wall framing.",
+  "url": "https://twocutweb.com/tools/wall-stud-framing-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "spacing",
+    "kind": "in",
+    "zero": false,
+    "label": "Stud spacing on center",
+    "type": "number",
+    "default": "16",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "corners",
+    "kind": "count",
+    "zero": true,
+    "label": "Three-stud corners",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "openings",
+    "kind": "count",
+    "zero": true,
+    "label": "Door or window openings",
+    "type": "number",
+    "default": "1",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "top_plates",
+    "kind": "count",
+    "zero": false,
+    "label": "Top plate runs (1 or 2)",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "plate_stock",
+    "kind": "",
+    "zero": true,
+    "label": "Plate board length",
+    "type": "select",
+    "default": "12",
+    "options": [
+     {
+      "value": "8",
+      "label": "8 ft"
+     },
+     {
+      "value": "10",
+      "label": "10 ft"
+     },
+     {
+      "value": "12",
+      "label": "12 ft"
+     },
+     {
+      "value": "14",
+      "label": "14 ft"
+     },
+     {
+      "value": "16",
+      "label": "16 ft"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "opening_width",
+    "kind": "in",
+    "zero": false,
+    "label": "Rough opening width (each opening)",
+    "type": "number",
+    "default": "36",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "wall_height",
+    "kind": "ft",
+    "zero": true,
+    "label": "Wall height for sheathing (0 = none)",
+    "type": "number",
+    "default": "8",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "stud_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per stud",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "plate_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per plate board",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "sheet_price",
+    "kind": "",
+    "zero": true,
+    "opt": true,
+    "label": "Price per sheathing sheet",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "rebar_grid",
+  "slug": "rebar-grid-calculator",
+  "engine": "engine_6783e07d3c8c.cjs",
+  "engine_type": "a",
+  "engine_id": "rebar-grid",
+  "source_sha256": "6783e07d3c8c44ef44095ea896a636e04dc57181a7867e537fd97962a933b819",
+  "title": "Rebar Grid Calculator",
+  "description": "Rebar bars for a slab grid.",
+  "url": "https://twocutweb.com/tools/rebar-grid-calculator/",
+  "fields": [
+   {
+    "key": "length",
+    "kind": "ft",
+    "zero": false,
+    "label": "Slab length",
+    "type": "number",
+    "default": "24",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "width",
+    "kind": "ft",
+    "zero": false,
+    "label": "Slab width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "spacing",
+    "kind": "in",
+    "zero": false,
+    "label": "Maximum bar spacing on center",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "cover",
+    "kind": "in",
+    "zero": false,
+    "label": "Clear edge cover",
+    "type": "number",
+    "default": "2",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "bar_diameter",
+    "kind": "in",
+    "zero": false,
+    "label": "Bar diameter",
+    "type": "number",
+    "default": "0.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "lap",
+    "kind": "in",
+    "zero": false,
+    "label": "Lap length",
+    "type": "number",
+    "default": "16",
+    "unit_us": "in",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "cabinet_door_cut_list",
+  "slug": "cabinet-door-cut-list",
+  "engine": "engine_5e2d6e8055d9.cjs",
+  "engine_type": "b",
+  "engine_id": "cabinet-door-cut-list",
+  "source_sha256": "5e2d6e8055d913d1379ad484626de2f7b77c6777b5b50a0cb6eb8a38fe914d9e",
+  "title": "Cabinet Door Cut List Calculator",
+  "description": "Cabinet door rail/stile/panel cut sizes.",
+  "url": "https://twocutweb.com/tools/cabinet-door-cut-list/",
+  "fields": [
+   {
+    "key": "opening_width_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Cabinet opening width",
+    "type": "number",
+    "default": "30",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "opening_height_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Cabinet opening height",
+    "type": "number",
+    "default": "24",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "door_count",
+    "kind": "count",
+    "zero": false,
+    "label": "Number of doors: 1 or 2",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "door_style",
+    "kind": "count",
+    "zero": true,
+    "label": "Door style",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Overlay: door covers the frame"
+     },
+     {
+      "value": "1",
+      "label": "Inset: door sits inside the opening"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "side_overlay_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Overlay on each outer side",
+    "type": "number",
+    "default": "0.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "vertical_overlay_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Overlay at top and bottom",
+    "type": "number",
+    "default": "0.5",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "meeting_gap_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Gap between two doors (and around an inset door)",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "stile_width_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Finished stile width",
+    "type": "number",
+    "default": "2",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "tenon_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Rail tenon depth at each end",
+    "type": "number",
+    "default": "0.375",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "panel_width_gap_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Panel allowance across the grain",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "panel_length_gap_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Panel allowance along the grain",
+    "type": "number",
+    "default": "0.0625",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "openings",
+    "kind": "count",
+    "zero": false,
+    "label": "Openings of this size",
+    "type": "number",
+    "default": "1",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "stock_thickness_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Lumber thickness as sold (4/4 = 1 in)",
+    "type": "number",
+    "default": "1",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "bf_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per board foot",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "chain_link_fence",
+  "slug": "chain-link-fence-bill",
+  "engine": "engine_5e2d6e8055d9.cjs",
+  "engine_type": "b",
+  "engine_id": "chain-link-fence-bill",
+  "source_sha256": "5e2d6e8055d913d1379ad484626de2f7b77c6777b5b50a0cb6eb8a38fe914d9e",
+  "title": "Chain Link Fence Material List Calculator",
+  "description": "Chain link fence bill of materials: mesh rolls, posts, rail, ties, concrete.",
+  "url": "https://twocutweb.com/tools/chain-link-fence-bill/",
+  "fields": [
+   {
+    "key": "net_run_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Net straight mesh run",
+    "type": "number",
+    "default": "150",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "fence_height_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Fence height",
+    "type": "number",
+    "default": "4",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "post_spacing_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Maximum line post spacing",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "roll_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Mesh length per roll",
+    "type": "number",
+    "default": "50",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "rail_piece_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Top rail length per piece",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "end_posts",
+    "kind": "count",
+    "zero": true,
+    "label": "End posts",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "corner_posts",
+    "kind": "count",
+    "zero": true,
+    "label": "Corner posts",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "gate_posts",
+    "kind": "count",
+    "zero": true,
+    "label": "Gate posts",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "tie_spacing_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Fence tie spacing",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "line_post_bags",
+    "kind": "count",
+    "zero": true,
+    "label": "50 lb fast-setting bags per line post",
+    "type": "number",
+    "default": "1",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "terminal_post_bags",
+    "kind": "count",
+    "zero": true,
+    "label": "50 lb fast-setting bags per terminal post",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "roll_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per mesh roll",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "line_post_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per line post",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "terminal_post_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per terminal post",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "rail_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per top rail piece",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per concrete bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "curtain_fabric",
+  "slug": "curtain-fabric-yardage",
+  "engine": "engine_5e2d6e8055d9.cjs",
+  "engine_type": "b",
+  "engine_id": "curtain-fabric-yardage",
+  "source_sha256": "5e2d6e8055d913d1379ad484626de2f7b77c6777b5b50a0cb6eb8a38fe914d9e",
+  "title": "Curtain Fabric Yardage Calculator",
+  "description": "Curtain fabric yardage for panels.",
+  "url": "https://twocutweb.com/tools/curtain-fabric-yardage/",
+  "fields": [
+   {
+    "key": "track_width_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Total track width",
+    "type": "number",
+    "default": "72",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "panel_count",
+    "kind": "count",
+    "zero": false,
+    "label": "Finished curtain panels",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "fullness_ratio",
+    "kind": "ratio",
+    "zero": false,
+    "label": "Fullness multiplier",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "fabric_width_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Fabric width before edges",
+    "type": "number",
+    "default": "54",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "unusable_edges_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Total unusable selvedge width",
+    "type": "number",
+    "default": "2",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "finished_drop_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Finished curtain drop",
+    "type": "number",
+    "default": "84",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "top_allowance_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Top construction allowance",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "hem_allowance_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Bottom hem allowance",
+    "type": "number",
+    "default": "8",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "pattern_repeat_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Vertical pattern repeat (0 if plain)",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "order_increment_yards",
+    "kind": "ratio",
+    "zero": false,
+    "label": "Supplier order increment in yards",
+    "type": "number",
+    "default": "0.25",
+    "unit_us": "",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "drop_ceiling_grid",
+  "slug": "drop-ceiling-grid-materials",
+  "engine": "engine_5e2d6e8055d9.cjs",
+  "engine_type": "b",
+  "engine_id": "drop-ceiling-grid-materials",
+  "source_sha256": "5e2d6e8055d913d1379ad484626de2f7b77c6777b5b50a0cb6eb8a38fe914d9e",
+  "title": "Drop Ceiling Grid Materials Calculator",
+  "description": "Drop (suspended) ceiling grid parts and tiles.",
+  "url": "https://twocutweb.com/tools/drop-ceiling-grid-materials/",
+  "fields": [
+   {
+    "key": "room_run_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room length along main runners",
+    "type": "number",
+    "default": "16",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "room_width_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Room width across runners",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "panel_width_ft",
+    "kind": "count",
+    "zero": false,
+    "label": "Panel width across runners: 2 or 4",
+    "type": "number",
+    "default": "2",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "main_piece_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Main-runner stock length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "angle_piece_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Wall angle stock length",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "panel_extra_percent",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra panels for cuts and damage",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "hanger_spacing_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Hanger wire spacing along main runners",
+    "type": "number",
+    "default": "4",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "wire_length_ft",
+    "kind": "ft",
+    "zero": true,
+    "opt": true,
+    "label": "Hanger wire to cut for each hanger",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "panel_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per panel",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "main_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per main runner",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "cross4_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per long (4 ft) cross tee",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "cross2_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per short (2 ft) cross tee",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   },
+   {
+    "key": "angle_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Price per wall angle",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "french_drain",
+  "slug": "french-drain-materials",
+  "engine": "engine_5e2d6e8055d9.cjs",
+  "engine_type": "b",
+  "engine_id": "french-drain-materials",
+  "source_sha256": "5e2d6e8055d913d1379ad484626de2f7b77c6777b5b50a0cb6eb8a38fe914d9e",
+  "title": "French Drain Materials Calculator",
+  "description": "French drain gravel, pipe and fabric.",
+  "url": "https://twocutweb.com/tools/french-drain-materials/",
+  "fields": [
+   {
+    "key": "run_ft",
+    "kind": "ft",
+    "zero": false,
+    "label": "Drain run",
+    "type": "number",
+    "default": "60",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "trench_width_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Trench width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "trench_depth_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Stone-filled trench depth",
+    "type": "number",
+    "default": "18",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "pipe_type",
+    "kind": "count",
+    "zero": true,
+    "label": "Drain type",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Perforated pipe in stone"
+     },
+     {
+      "value": "1",
+      "label": "Stone only, no pipe"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "pipe_diameter_in",
+    "kind": "in",
+    "zero": false,
+    "label": "Pipe outside diameter",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "wrap",
+    "kind": "count",
+    "zero": true,
+    "label": "Filter fabric",
+    "type": "select",
+    "default": "0",
+    "options": [
+     {
+      "value": "0",
+      "label": "Line the trench and fold over the top"
+     },
+     {
+      "value": "1",
+      "label": "Sock on the pipe only"
+     },
+     {
+      "value": "2",
+      "label": "Line the trench and sock the pipe"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "fabric_lap_in",
+    "kind": "in",
+    "zero": true,
+    "label": "Fabric overlap at top",
+    "type": "number",
+    "default": "6",
+    "unit_us": "in",
+    "unit_metric": ""
+   },
+   {
+    "key": "stone_extra_percent",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra stone allowance",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": ""
+   },
+   {
+    "key": "stone_lb_yd3",
+    "kind": "lbyd3",
+    "zero": false,
+    "label": "Stone weight per cubic yard",
+    "type": "number",
+    "default": "2632.5",
+    "unit_us": "lb/yd³",
+    "unit_metric": ""
+   },
+   {
+    "key": "pipe_piece_ft",
+    "kind": "ft",
+    "zero": true,
+    "opt": true,
+    "label": "Pipe length per piece or coil",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "fabric_roll_width_ft",
+    "kind": "ft",
+    "zero": true,
+    "opt": true,
+    "label": "Fabric roll width",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "fabric_roll_length_ft",
+    "kind": "ft",
+    "zero": true,
+    "opt": true,
+    "label": "Fabric roll length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "pipe_price_ft",
+    "kind": "perft",
+    "zero": true,
+    "opt": true,
+    "label": "Pipe price per foot",
+    "type": "number",
+    "default": "",
+    "unit_us": "$/ft",
+    "unit_metric": ""
+   },
+   {
+    "key": "fabric_roll_price",
+    "kind": "money",
+    "zero": true,
+    "opt": true,
+    "label": "Fabric price per roll",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": ""
+   }
+  ]
+ },
+ {
+  "name": "carpet_roll",
+  "slug": "carpet-roll-yardage",
+  "engine": "engine_4fcd005e95e5.cjs",
+  "engine_type": "c",
+  "engine_id": "carpet-roll-yardage",
+  "source_sha256": "4fcd005e95e5a9e73f3586a4969a38a6848c8651144ed0580055cc07d002db57",
+  "title": "Carpet Roll Yardage Calculator",
+  "description": "Carpet yardage from roll width.",
+  "url": "https://twocutweb.com/tools/carpet-roll-yardage/",
+  "fields": [
+   {
+    "key": "room_length_1",
+    "kind": "feet",
+    "zero": false,
+    "label": "Room 1 cut direction length",
+    "type": "number",
+    "default": "15",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "room_width_1",
+    "kind": "feet",
+    "zero": false,
+    "label": "Room 1 width across strips",
+    "type": "number",
+    "default": "13",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "room_length_2",
+    "kind": "feet",
+    "zero": false,
+    "label": "Room 2 cut direction length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "room_width_2",
+    "kind": "feet",
+    "zero": false,
+    "label": "Room 2 width across strips",
+    "type": "number",
+    "default": "10",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "room_length_3",
+    "kind": "feet",
+    "zero": false,
+    "label": "Room 3 cut direction length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "room_width_3",
+    "kind": "feet",
+    "zero": false,
+    "label": "Room 3 width across strips",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "usable_roll_width",
+    "kind": "feet",
+    "zero": false,
+    "label": "Usable roll width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "end_allowance",
+    "kind": "feet",
+    "zero": true,
+    "label": "Extra length per strip",
+    "type": "number",
+    "default": "0.5",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "side_allowance",
+    "kind": "feet",
+    "zero": true,
+    "label": "Extra width per room",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "stairs",
+    "kind": "count",
+    "zero": true,
+    "label": "Carpeted stairs (number of steps, 0 for none)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "stair_width",
+    "kind": "feet",
+    "zero": false,
+    "label": "Stair width",
+    "type": "number",
+    "default": "3",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "tread_depth",
+    "kind": "inches",
+    "zero": false,
+    "label": "Tread depth",
+    "type": "number",
+    "default": "10",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "riser_height",
+    "kind": "inches",
+    "zero": false,
+    "label": "Riser height",
+    "type": "number",
+    "default": "7.75",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "doorways",
+    "kind": "feet",
+    "zero": true,
+    "label": "Doorway widths to skip for tack strip (total)",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra linear order percentage",
+    "type": "number",
+    "default": "0",
+    "unit_us": "%",
+    "unit_metric": "%"
+   }
+  ]
+ },
+ {
+  "name": "caulk_cartridges",
+  "slug": "caulk-cartridges",
+  "engine": "engine_4fcd005e95e5.cjs",
+  "engine_type": "c",
+  "engine_id": "caulk-cartridges",
+  "source_sha256": "4fcd005e95e5a9e73f3586a4969a38a6848c8651144ed0580055cc07d002db57",
+  "title": "Caulk Cartridge Calculator",
+  "description": "Caulk cartridges for joint length and size.",
+  "url": "https://twocutweb.com/tools/caulk-cartridges/",
+  "fields": [
+   {
+    "key": "joint_run_1",
+    "kind": "feet",
+    "zero": false,
+    "label": "Joint 1 length",
+    "type": "number",
+    "default": "180",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "joint_width_1",
+    "kind": "inches",
+    "zero": false,
+    "label": "Joint 1 width (bead diameter for a round bead)",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_depth_1",
+    "kind": "inches",
+    "zero": false,
+    "label": "Joint 1 fill depth (not used for a round bead)",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_shape_1",
+    "kind": "select",
+    "zero": false,
+    "label": "Joint 1 shape",
+    "type": "select",
+    "default": "rectangle",
+    "options": [
+     {
+      "value": "rectangle",
+      "label": "Rectangular fill"
+     },
+     {
+      "value": "triangle",
+      "label": "Triangular fill (half cross section)"
+     },
+     {
+      "value": "round",
+      "label": "Round bead (diameter = width)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "joint_run_2",
+    "kind": "feet",
+    "zero": false,
+    "label": "Joint 2 length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "joint_width_2",
+    "kind": "inches",
+    "zero": false,
+    "label": "Joint 2 width (bead diameter for a round bead)",
+    "type": "number",
+    "default": "",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_depth_2",
+    "kind": "inches",
+    "zero": false,
+    "label": "Joint 2 fill depth (not used for a round bead)",
+    "type": "number",
+    "default": "",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_shape_2",
+    "kind": "select",
+    "zero": false,
+    "label": "Joint 2 shape",
+    "type": "select",
+    "default": "rectangle",
+    "options": [
+     {
+      "value": "rectangle",
+      "label": "Rectangular fill"
+     },
+     {
+      "value": "triangle",
+      "label": "Triangular fill (half cross section)"
+     },
+     {
+      "value": "round",
+      "label": "Round bead (diameter = width)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "joint_run_3",
+    "kind": "feet",
+    "zero": false,
+    "label": "Joint 3 length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "joint_width_3",
+    "kind": "inches",
+    "zero": false,
+    "label": "Joint 3 width (bead diameter for a round bead)",
+    "type": "number",
+    "default": "",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_depth_3",
+    "kind": "inches",
+    "zero": false,
+    "label": "Joint 3 fill depth (not used for a round bead)",
+    "type": "number",
+    "default": "",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_shape_3",
+    "kind": "select",
+    "zero": false,
+    "label": "Joint 3 shape",
+    "type": "select",
+    "default": "rectangle",
+    "options": [
+     {
+      "value": "rectangle",
+      "label": "Rectangular fill"
+     },
+     {
+      "value": "triangle",
+      "label": "Triangular fill (half cross section)"
+     },
+     {
+      "value": "round",
+      "label": "Round bead (diameter = width)"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "tube",
+    "kind": "select",
+    "zero": false,
+    "label": "Tube size (fills the volume below)",
+    "type": "select",
+    "default": "c101",
+    "options": [
+     {
+      "value": "c101",
+      "label": "10.1 fl oz cartridge"
+     },
+     {
+      "value": "t55",
+      "label": "5.5 fl oz squeeze tube"
+     },
+     {
+      "value": "custom",
+      "label": "Other size: type it below"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "usable_cartridge",
+    "kind": "floz",
+    "zero": false,
+    "label": "Usable cartridge volume",
+    "type": "number",
+    "default": "10.1",
+    "unit_us": "US fl oz",
+    "unit_metric": "mL"
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Purge and handling waste",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": "%"
+   },
+   {
+    "key": "cartridge_price",
+    "kind": "price",
+    "zero": true,
+    "opt": true,
+    "label": "Price per cartridge",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": "$"
+   }
+  ]
+ },
+ {
+  "name": "grout",
+  "slug": "grout",
+  "engine": "engine_4fcd005e95e5.cjs",
+  "engine_type": "c",
+  "engine_id": "grout",
+  "source_sha256": "4fcd005e95e5a9e73f3586a4969a38a6848c8651144ed0580055cc07d002db57",
+  "title": "Multi-Area Grout Package Planner",
+  "description": "Grout quantity for a tiled area by tile and joint size.",
+  "url": "https://twocutweb.com/tools/grout/",
+  "fields": [
+   {
+    "key": "method",
+    "kind": "select",
+    "zero": false,
+    "label": "Method",
+    "type": "select",
+    "default": "geometry",
+    "options": [
+     {
+      "value": "geometry",
+      "label": "Tile size and joint width"
+     },
+     {
+      "value": "label",
+      "label": "Coverage from the grout label table"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "area",
+    "kind": "area",
+    "zero": false,
+    "label": "Tile area to grout",
+    "type": "number",
+    "default": "200",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "tile_length",
+    "kind": "inches",
+    "zero": false,
+    "label": "Tile length",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "tile_width",
+    "kind": "inches",
+    "zero": false,
+    "label": "Tile width",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "tile_thickness",
+    "kind": "inches",
+    "zero": false,
+    "label": "Tile thickness (joint depth)",
+    "type": "number",
+    "default": "0.375",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "joint_width",
+    "kind": "inches",
+    "zero": false,
+    "label": "Grout joint width",
+    "type": "number",
+    "default": "0.125",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "package_volume",
+    "kind": "gal",
+    "zero": false,
+    "label": "Pail size",
+    "type": "number",
+    "default": "1",
+    "unit_us": "US gal",
+    "unit_metric": "L"
+   },
+   {
+    "key": "label_coverage",
+    "kind": "area",
+    "zero": false,
+    "label": "Label coverage per package for your tile and joint",
+    "type": "number",
+    "default": "208",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra for cleanup and mixing",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": "%"
+   },
+   {
+    "key": "package_price",
+    "kind": "price",
+    "zero": true,
+    "opt": true,
+    "label": "Price per pail or package",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": "$"
+   }
+  ]
+ },
+ {
+  "name": "metal_roof_panels",
+  "slug": "metal-roof-panel-count",
+  "engine": "engine_4fcd005e95e5.cjs",
+  "engine_type": "c",
+  "engine_id": "metal-roof-panel-count",
+  "source_sha256": "4fcd005e95e5a9e73f3586a4969a38a6848c8651144ed0580055cc07d002db57",
+  "title": "Metal Roof Panel Count Calculator",
+  "description": "Metal roof panels for a roof plane.",
+  "url": "https://twocutweb.com/tools/metal-roof-panel-count/",
+  "fields": [
+   {
+    "key": "mode",
+    "kind": "select",
+    "zero": false,
+    "label": "Roof input",
+    "type": "select",
+    "default": "planes",
+    "options": [
+     {
+      "value": "planes",
+      "label": "Measured roof planes (up to 3)"
+     },
+     {
+      "value": "gable",
+      "label": "Gable roof from the footprint"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "eave_width_1",
+    "kind": "feet",
+    "zero": false,
+    "label": "Plane 1 eave width",
+    "type": "number",
+    "default": "24",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "slope_length_1",
+    "kind": "feet",
+    "zero": false,
+    "label": "Plane 1 measured slope length",
+    "type": "number",
+    "default": "40",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "eave_width_2",
+    "kind": "feet",
+    "zero": false,
+    "label": "Plane 2 eave width",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "slope_length_2",
+    "kind": "feet",
+    "zero": false,
+    "label": "Plane 2 measured slope length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "eave_width_3",
+    "kind": "feet",
+    "zero": false,
+    "label": "Plane 3 eave width",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "slope_length_3",
+    "kind": "feet",
+    "zero": false,
+    "label": "Plane 3 measured slope length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "building_length",
+    "kind": "feet",
+    "zero": false,
+    "label": "Building length along the ridge",
+    "type": "number",
+    "default": "30",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "building_width",
+    "kind": "feet",
+    "zero": false,
+    "label": "Building width, wall to wall",
+    "type": "number",
+    "default": "24",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "overhang",
+    "kind": "feet",
+    "zero": true,
+    "label": "Overhang at eaves and gable ends",
+    "type": "number",
+    "default": "1",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "pitch",
+    "kind": "pitch",
+    "zero": true,
+    "label": "Roof pitch (rise per 12 of run)",
+    "type": "number",
+    "default": "4",
+    "unit_us": "in 12",
+    "unit_metric": "in 12"
+   },
+   {
+    "key": "effective_width",
+    "kind": "inches",
+    "zero": false,
+    "label": "Effective panel cover width",
+    "type": "number",
+    "default": "36",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "length_allowance",
+    "kind": "feet",
+    "zero": true,
+    "label": "Length allowance per panel",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Extra panels percentage",
+    "type": "number",
+    "default": "0",
+    "unit_us": "%",
+    "unit_metric": "%"
+   },
+   {
+    "key": "trim_length",
+    "kind": "feet",
+    "zero": true,
+    "opt": true,
+    "label": "Trim piece length",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft",
+    "unit_metric": "m"
+   },
+   {
+    "key": "panel_price",
+    "kind": "price",
+    "zero": true,
+    "opt": true,
+    "label": "Price per panel",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": "$"
+   }
+  ]
+ },
+ {
+  "name": "self_leveling_underlayment",
+  "slug": "self-leveling-underlayment-bags",
+  "engine": "engine_4fcd005e95e5.cjs",
+  "engine_type": "c",
+  "engine_id": "self-leveling-underlayment-bags",
+  "source_sha256": "4fcd005e95e5a9e73f3586a4969a38a6848c8651144ed0580055cc07d002db57",
+  "title": "Self Leveling Underlayment Bags Calculator",
+  "description": "Self-leveling underlayment bags for area and depth.",
+  "url": "https://twocutweb.com/tools/self-leveling-underlayment-bags/",
+  "fields": [
+   {
+    "key": "zone_area_1",
+    "kind": "area",
+    "zero": false,
+    "label": "Zone 1 area",
+    "type": "number",
+    "default": "300",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "zone_depth_1",
+    "kind": "inches",
+    "zero": false,
+    "label": "Zone 1 average fill depth",
+    "type": "number",
+    "default": "0.25",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "zone_area_2",
+    "kind": "area",
+    "zero": false,
+    "label": "Zone 2 area",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "zone_depth_2",
+    "kind": "inches",
+    "zero": false,
+    "label": "Zone 2 average fill depth",
+    "type": "number",
+    "default": "",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "zone_area_3",
+    "kind": "area",
+    "zero": false,
+    "label": "Zone 3 area",
+    "type": "number",
+    "default": "",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "zone_depth_3",
+    "kind": "inches",
+    "zero": false,
+    "label": "Zone 3 average fill depth",
+    "type": "number",
+    "default": "",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "bag_coverage",
+    "kind": "area",
+    "zero": false,
+    "label": "Label coverage per bag",
+    "type": "number",
+    "default": "25",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "reference_depth",
+    "kind": "inches",
+    "zero": false,
+    "label": "Depth the bag coverage is based on",
+    "type": "number",
+    "default": "0.25",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Handling waste",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": "%"
+   },
+   {
+    "key": "bag_price",
+    "kind": "price",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": "$"
+   }
+  ]
+ },
+ {
+  "name": "thinset_mortar",
+  "slug": "thinset-mortar-bags",
+  "engine": "engine_4fcd005e95e5.cjs",
+  "engine_type": "c",
+  "engine_id": "thinset-mortar-bags",
+  "source_sha256": "4fcd005e95e5a9e73f3586a4969a38a6848c8651144ed0580055cc07d002db57",
+  "title": "Thinset Mortar Bags Calculator",
+  "description": "Thinset mortar bags for a tile area.",
+  "url": "https://twocutweb.com/tools/thinset-mortar-bags/",
+  "fields": [
+   {
+    "key": "tile_area",
+    "kind": "area",
+    "zero": false,
+    "label": "Tile area",
+    "type": "number",
+    "default": "120",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "deduction_area",
+    "kind": "area",
+    "zero": true,
+    "label": "Openings or areas not tiled",
+    "type": "number",
+    "default": "0",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "trowel",
+    "kind": "select",
+    "zero": false,
+    "label": "Trowel notch (fills the coverage below)",
+    "type": "select",
+    "default": "vb_38",
+    "options": [
+     {
+      "value": "custom",
+      "label": "My bag label: type the coverage below"
+     },
+     {
+      "value": "vb_14",
+      "label": "1/4 × 1/4 × 1/4 in square notch: 90 ft²"
+     },
+     {
+      "value": "vb_38",
+      "label": "1/4 × 3/8 × 1/4 in square notch: 60 ft²"
+     },
+     {
+      "value": "vb_12",
+      "label": "1/2 × 1/2 × 1/2 in square notch: 42 ft²"
+     },
+     {
+      "value": "m_316",
+      "label": "3/16 × 1/4 in notch: 150 ft²"
+     },
+     {
+      "value": "m_14",
+      "label": "1/4 × 1/4 × 1/4 in square notch: 75 ft²"
+     },
+     {
+      "value": "m_38",
+      "label": "1/4 × 3/8 × 1/4 in square notch: 55 ft²"
+     },
+     {
+      "value": "m_12",
+      "label": "1/2 × 1/2 × 1/2 in square notch: 38 ft²"
+     },
+     {
+      "value": "m_34",
+      "label": "1/2 × 3/4 × 1/2 in square notch: 25 ft²"
+     }
+    ],
+    "unit_us": "",
+    "unit_metric": ""
+   },
+   {
+    "key": "bag_coverage",
+    "kind": "area",
+    "zero": false,
+    "label": "Coverage per bag for that trowel",
+    "type": "number",
+    "default": "60",
+    "unit_us": "ft²",
+    "unit_metric": "m²"
+   },
+   {
+    "key": "tile_side",
+    "kind": "inches",
+    "zero": false,
+    "label": "Longest tile side",
+    "type": "number",
+    "default": "12",
+    "unit_us": "in",
+    "unit_metric": "mm"
+   },
+   {
+    "key": "back_trowel",
+    "kind": "percent",
+    "zero": true,
+    "opt": true,
+    "label": "Extra mortar for back-troweling",
+    "type": "number",
+    "default": "",
+    "unit_us": "%",
+    "unit_metric": "%"
+   },
+   {
+    "key": "waste",
+    "kind": "percent",
+    "zero": true,
+    "label": "Cutting and handling waste",
+    "type": "number",
+    "default": "10",
+    "unit_us": "%",
+    "unit_metric": "%"
+   },
+   {
+    "key": "bag_price",
+    "kind": "price",
+    "zero": true,
+    "opt": true,
+    "label": "Price per bag",
+    "type": "number",
+    "default": "",
+    "unit_us": "$",
+    "unit_metric": "$"
+   }
+  ]
+ },
+ {
+  "name": "plywood",
+  "slug": "plywood",
+  "engine": "engine_9a4cd9ed6518.cjs",
+  "engine_type": "plywood",
+  "source_sha256": "9a4cd9ed651884568329538e060e9de4abd736395b554335363b989c727a7e7f",
+  "url": "https://twocutweb.com/tools/plywood/"
+ },
+ {
+  "name": "deck",
+  "slug": "deck",
+  "engine": "engine_f35502246e5a.cjs",
+  "engine_type": "deck",
+  "source_sha256": "f35502246e5abe7f006167397a35d994a29bc360e8d1d22c9cdbf7f2ed7905df",
+  "url": "https://twocutweb.com/tools/deck/"
+ }
+]
