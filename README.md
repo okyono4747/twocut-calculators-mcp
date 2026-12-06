@@ -1,5 +1,7 @@
 # TwoCut Calculators MCP Server
 
+[![okyono4747/twocut-calculators-mcp MCP server](https://glama.ai/mcp/servers/okyono4747/twocut-calculators-mcp/badges/score.svg)](https://glama.ai/mcp/servers/okyono4747/twocut-calculators-mcp)
+
 Free construction and DIY material calculators from **[TwoCut — twocutweb.com](https://twocutweb.com/tools/)**, available to AI agents as a remote **MCP server** and a plain **JSON API**.
 Ask an agent "how many 80 lb bags of concrete for a 10×8 ft, 4 in slab?" and it gets the same answer, worked steps and link as the calculator on the site.
 
@@ -82,6 +84,13 @@ Units: field tools take `units=us` (feet, inches, ft², ft³) or `units=metric` 
 | `thinset_mortar` | Thinset Mortar Bags Calculator | [twocutweb.com/tools/thinset-mortar-bags/](https://twocutweb.com/tools/thinset-mortar-bags/) |
 | `plywood` | Plywood, OSB, MDF & marine plywood sheet weight | [twocutweb.com/tools/plywood/](https://twocutweb.com/tools/plywood/) |
 | `deck` | Deck boards, joists & screws | [twocutweb.com/tools/deck/](https://twocutweb.com/tools/deck/) |
+
+## Try it on Glama
+
+This server is listed on Glama: [glama.ai/mcp/servers/okyono4747/twocut-calculators-mcp](https://glama.ai/mcp/servers/okyono4747/twocut-calculators-mcp). There you can:
+
+- browse the server's tools and check its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector)
 
 ## How it works
 
