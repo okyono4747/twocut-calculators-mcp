@@ -17,7 +17,7 @@ export const TOOLS = TOOLS_JSON.map(t => ({ ...t }));
 const BY_NAME = Object.fromEntries(TOOLS.map(t => [t.name, t]));
 
 const PLYWOOD_PAGES = { marine: 'marine-plywood-weight/', mdf: 'mdf-weight/', osb: 'osb-weight/' };
-const NOTE = 'Estimate only: check product labels and local codes. Open calculator_url for the interactive calculator, diagrams, sources and step-by-step explanation.';
+const NOTE = 'Estimate only: check product labels and local codes.';
 
 function metricUnit(t, f) {
   if (t.engine_type === 'c') return f.unit_metric;
@@ -84,9 +84,9 @@ export function toolTitle(t) {
 }
 
 export function toolDescription(t) {
-  if (t.engine_type === 'plywood') return 'Weight of plywood, OSB, MDF, particleboard or marine plywood sheets in lb and kg (per sheet and total, with density range). Same engine as ' + t.url;
-  if (t.engine_type === 'deck') return 'Deck boards, joists and screws/hidden clips for one rectangular deck, with least-waste board length and AWC DCA 6 joist span check. Same engine as ' + t.url;
-  return `${t.description} Same engine as ${t.url} — returns the headline answer, summary lines, worked steps and the calculator page link.`;
+  if (t.engine_type === 'plywood') return 'Weight of plywood, OSB, MDF, particleboard or marine plywood sheets in lb and kg (per sheet and total, with density range).';
+  if (t.engine_type === 'deck') return 'Deck boards, joists and screws/hidden clips for one rectangular deck, with least-waste board length and AWC DCA 6 joist span check.';
+  return `${t.description} Returns the answer, summary lines and worked steps.`;
 }
 
 // ---------- computing ----------
@@ -177,7 +177,7 @@ export function compute(name, args = {}) {
     if (e instanceof InputError) throw e;
     throw new InputError(e && e.message ? e.message : String(e));
   }
-  return { tool: t.name, ...out, calculator_url: out.calculator_url || t.url, source: 'TwoCut free calculators — ' + SITE, note: NOTE };
+  return { tool: t.name, ...out, calculator_url: out.calculator_url || t.url, note: NOTE };
 }
 
 export { InputError, BY_NAME };

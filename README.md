@@ -39,7 +39,7 @@ Response (shortened):
  "summary": ["Ready-mix volume: 1.09 yd³ with waste (0.99 yd³ before waste)", "Bagged mix to carry: 3,920 lb in 80 lb bags"],
  "steps": ["Slab volume: 80 ft² × 4 in ÷ 12 = 26.67 ft³", "..."],
  "calculator_url": "https://twocutweb.com/tools/concrete-slab-calculator/",
- "note": "Estimate only: check product labels and local codes. ..."
+ "note": "Estimate only: check product labels and local codes."
 }
 ```
 
