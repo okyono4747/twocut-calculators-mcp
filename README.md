@@ -109,6 +109,7 @@ Example client configuration (replace the path with your clone's location):
 - Server card: https://mcp.twocutweb.com/mcp/server-card
 - AI catalog: https://mcp.twocutweb.com/.well-known/ai-catalog.json
 - OpenAPI 3.1 spec: https://mcp.twocutweb.com/openapi.json (plain HTTP `GET /api/{tool}`)
+- Developer page: https://twocutweb.com/tools/developers/
 - Glama listing: https://glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp
 
 ## JSON API examples
