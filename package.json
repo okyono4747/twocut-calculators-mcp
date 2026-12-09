@@ -1,6 +1,6 @@
 {
   "name": "twocut-calculators-mcp",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "description": "TwoCut construction & DIY calculators as a remote MCP server and JSON API (Cloudflare Worker).",
   "type": "module",

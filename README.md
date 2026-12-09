@@ -8,7 +8,7 @@ Ask an agent "how many 80 lb bags of concrete for a 10×8 ft, 4 in slab?" and it
 - MCP endpoint (Streamable HTTP, no auth): `https://mcp.twocutweb.com/mcp`
 - JSON API: `https://mcp.twocutweb.com/api/<tool>?...` · tool list: [`/api`](https://mcp.twocutweb.com/api)
 - Every result includes `calculator_url` (the interactive page with diagrams, sources and options) and a short `note`.
-- Read-only, stateless, free. Results are estimates — check product labels and local codes.
+- Free. Inputs are used only to compute each result and are not stored. Results are estimates — check product labels and local codes.
 
 ## Connect
 
@@ -111,6 +111,10 @@ Example client configuration (replace the path with your clone's location):
 - OpenAPI 3.1 spec: https://mcp.twocutweb.com/openapi.json (plain HTTP `GET /api/{tool}`)
 - Developer page: https://twocutweb.com/tools/developers/
 - Glama listing: https://glama.ai/mcp/connectors/io.github.okyono4747/twocut-calculators-mcp
+
+## Privacy
+We count how many times each tool is called (tool name, whether the call came through MCP or the JSON API, and the date only). We do not store the values you enter, your IP address, or anything that identifies you.
+Details: https://mcp.twocutweb.com/privacy
 
 ## JSON API examples
 

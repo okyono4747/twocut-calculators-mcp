@@ -6,3 +6,10 @@ workers_dev = true
 routes = [
   { pattern = "mcp.twocutweb.com", custom_domain = true }
 ]
+
+# Count-only usage counter (tool name, channel, UTC day, count). No inputs, IP or user agent. Free-tier D1.
+# Workers observability/logs stay off on purpose: /api inputs are in the URL.
+[[d1_databases]]
+binding = "COUNTS"
+database_name = "twocut-mcp-counts"
+database_id = "d5c2d5e6-6473-435c-ac13-b784f341caa2"

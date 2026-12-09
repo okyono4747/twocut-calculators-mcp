@@ -1,7 +1,7 @@
 // REVENUE_EXECUTION.md: TwoCut calculators as a stateless remote MCP server (Streamable HTTP, JSON responses) + JSON API.
 import { TOOLS, BY_NAME, compute, inputSchema, toolTitle, toolDescription, InputError } from './calc.js';
 
-const VERSION = '1.1.0';
+const VERSION = '1.1.1';
 const SERVER_INFO = { name: 'twocut-calculators', title: 'TwoCut Construction & DIY Calculators', version: VERSION, websiteUrl: 'https://twocutweb.com/tools/' };
 const PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05'];
 const INSTRUCTIONS = 'Construction and DIY material quantity calculators from TwoCut (https://twocutweb.com/tools/). Each tool returns the quantity to buy, worked steps and calculator_url, the matching interactive calculator page with input options, diagrams and sources.';
@@ -13,7 +13,7 @@ const json = (body, status = 200, extra = {}) => new Response(JSON.stringify(bod
 export const MCP_TOOLS = TOOLS.map(t => ({ name: t.name, title: toolTitle(t), description: toolDescription(t), inputSchema: inputSchema(t),
   annotations: { title: toolTitle(t), readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false } }));
 
-function rpc(msg) {
+function rpc(msg, counted = []) {
   const { id, method, params } = msg || {};
   const ok = result => ({ jsonrpc: '2.0', id, result });
   const err = (code, message) => ({ jsonrpc: '2.0', id: id ?? null, error: { code, message } });
@@ -34,6 +34,7 @@ function rpc(msg) {
         const r = compute(name, (params && params.arguments) || {});
         const text = [r.headline, ...(r.summary || [])].join('\n') + (r.steps && r.steps.length ? '\n\nSteps:\n' + r.steps.map((s, i) => `${i + 1}. ${s}`).join('\n') : '')
           + `\n\nCalculator page: ${r.calculator_url}\n${r.note}`;
+        counted.push(name);
         return ok({ content: [{ type: 'text', text }], structuredContent: r, isError: false });
       } catch (e) {
         if (e instanceof InputError) return ok({ content: [{ type: 'text', text: `Input problem: ${e.message}` }], isError: true });
@@ -46,27 +47,30 @@ function rpc(msg) {
   }
 }
 
-async function handleMcp(request) {
+async function handleMcp(request, env, ctx) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
   if (request.method === 'GET') return new Response('This MCP endpoint is stateless and does not offer an SSE stream. POST JSON-RPC messages here.', { status: 405, headers: { Allow: 'POST, OPTIONS', ...CORS } });
   if (request.method === 'DELETE') return new Response(null, { status: 405, headers: { Allow: 'POST, OPTIONS', ...CORS } });
   if (request.method !== 'POST') return new Response(null, { status: 405, headers: CORS });
   let body;
   try { body = await request.json(); } catch { return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400); }
+  const counted = [];
   if (Array.isArray(body)) {
-    const out = body.map(rpc).filter(Boolean);
+    const out = body.map(m => rpc(m, counted)).filter(Boolean);
+    for (const n of counted) countCall(env, ctx, n, 'mcp');
     return out.length ? json(out) : new Response(null, { status: 202, headers: CORS });
   }
-  const out = rpc(body);
+  const out = rpc(body, counted);
+  for (const n of counted) countCall(env, ctx, n, 'mcp');
   return out ? json(out) : new Response(null, { status: 202, headers: CORS });
 }
 
-function handleApi(url) {
+function handleApi(url, env, ctx) {
   const name = decodeURIComponent(url.pathname.replace(/^\/api\/?/, '').replace(/\/$/, '')).replace(/-/g, '_');
   if (!name) return json({ tools: MCP_TOOLS.map(t => ({ name: t.name, title: t.title, endpoint: `${url.origin}/api/${t.name}`, calculator_url: BY_NAME[t.name].url, inputs: t.inputSchema.properties })) });
   if (!BY_NAME[name]) return json({ error: `Unknown tool "${name}". See ${url.origin}/api for the list.` }, 404);
   const args = Object.fromEntries(url.searchParams);
-  try { return json(compute(name, args)); }
+  try { const r = compute(name, args); countCall(env, ctx, name, 'api'); return json(r); }
   catch (e) { return json({ error: e.message, calculator_url: BY_NAME[name].url }, e instanceof InputError ? 400 : 500); }
 }
 
@@ -93,14 +97,20 @@ function privacy() {
   const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Privacy policy — TwoCut Calculators MCP server &amp; JSON API</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:860px;margin:2rem auto;padding:0 1rem;color:#1d2327}</style></head><body>
 <h1>Privacy policy — TwoCut Calculators MCP server &amp; JSON API</h1>
-<p>Last updated: 2026-12-06. This policy covers the remote MCP server at <code>https://mcp.twocutweb.com/mcp</code> and the JSON API at <code>https://mcp.twocutweb.com/api/</code>. The website twocutweb.com has its own <a href="https://twocutweb.com/privacy/">privacy notice</a>.</p>
+<p>Last updated: 2026-12-09. This policy covers the remote MCP server at <code>https://mcp.twocutweb.com/mcp</code> and the JSON API at <code>https://mcp.twocutweb.com/api/</code>. The website twocutweb.com has its own <a href="https://twocutweb.com/privacy/">privacy notice</a>.</p>
 <h2>Who operates it</h2><p>TwoCut, operated by 52 MALL, Republic of Korea. Contact: <a href="mailto:hello@twocutweb.com">hello@twocutweb.com</a>.</p>
 <h2>What data the server receives</h2><ul>
 <li>The name of the calculator tool and the inputs sent with the call (measurements, unit system and options such as material or thickness). Nothing else from your conversation with an AI assistant is sent to or requested by this server.</li>
 <li>Standard request metadata that every web request carries (IP address, user agent, time), which our hosting provider Cloudflare processes to deliver and protect the service.</li></ul>
 <p>There are no accounts, no sign-in, no cookies and no tracking or advertising code in MCP or API responses.</p>
-<h2>How the data is used</h2><p>Inputs are used only to compute the result returned for that call. The server is stateless: it does not write inputs or results to a database or to persistent logs, does not build user profiles and does not use the data for advertising or model training.</p>
-<h2>Sharing and retention</h2><p>We do not sell or share the data. We keep no copy after the response is sent. Cloudflare may keep request metadata for a limited time for security and operations under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>.</p>
+<h2>How the data is used</h2>
+<p>Inputs are used only to compute the result returned for that call. We do not store the inputs or the results.</p>
+<p>The data is not used for advertising or model training. We do not build user profiles. There are no accounts and no cookies. Responses from the MCP server and the JSON API contain no tracking or ad code.</p>
+<h2>Usage count</h2>
+<p>Each successful tool call through MCP (tools/call) or the JSON API (GET /api/&lt;tool&gt;) adds 1 to a daily counter stored in a Cloudflare D1 database. Each counter row holds only the tool name, the channel (MCP or JSON API), the UTC date, and the count.</p>
+<p>We count how many times each tool is called (tool name, whether the call came through MCP or the JSON API, and the date only). We do not store the values you enter, your IP address, or anything that identifies you.</p>
+<h2>Sharing and retention</h2>
+<p>We do not sell or share the data. Cloudflare, which hosts this service, processes standard request metadata (IP address, user agent, and time) to deliver and protect the service, under its own <a href="https://www.cloudflare.com/privacypolicy/">privacy policy</a>. We do not turn on Cloudflare Workers request logging.</p>
 <h2>Changes and contact</h2><p>Changes to this policy are posted on this page with a new date. Questions or requests: <a href="mailto:hello@twocutweb.com">hello@twocutweb.com</a>.</p>
 </body></html>`;
   return new Response(html, { headers: { 'Content-Type': 'text/html; charset=utf-8', ...CORS } });
@@ -156,16 +166,27 @@ async function etagged(request, body, type) {
   return new Response(text, { headers });
 }
 
+// Count-only usage metric (owner approved 2026-12-09): one D1 row per UTC day, tool and channel ('mcp' or 'api') holding a
+// count. Only successful calls to a known tool name are counted. No inputs, results, IP or user agent are written.
+// Fire-and-forget: a failed write (free-tier limit, outage) never affects the response. No env (stdio, tests) = no count.
+function countCall(env, ctx, tool, transport) {
+  if (!env || !env.COUNTS || !BY_NAME[tool]) return;
+  const day = new Date().toISOString().slice(0, 10);
+  const p = env.COUNTS.prepare('INSERT INTO calls (day, tool, transport, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT(day, tool, transport) DO UPDATE SET n = n + 1')
+    .bind(day, tool, transport).run().catch(() => {});
+  if (ctx && ctx.waitUntil) ctx.waitUntil(p);
+}
+
 export default {
-  async fetch(request) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (request.method === 'GET' && (url.pathname === '/mcp/.well-known/glama.json' || url.pathname === '/.well-known/glama.json')) return json(GLAMA_CLAIM);
     if (request.method === 'GET' && (url.pathname === '/mcp/server-card' || url.pathname === '/mcp/server-card/')) return etagged(request, serverCard(), 'application/mcp-server-card+json');
     if (request.method === 'GET' && url.pathname === '/.well-known/ai-catalog.json') return etagged(request, aiCatalog(), 'application/json');
     if (request.method === 'GET' && url.pathname === '/openapi.json') return etagged(request, openapi(), 'application/json');
-    if (url.pathname === '/mcp' || url.pathname === '/mcp/') return handleMcp(request);
+    if (url.pathname === '/mcp' || url.pathname === '/mcp/') return handleMcp(request, env, ctx);
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
-    if (url.pathname === '/api' || url.pathname.startsWith('/api/')) return handleApi(url);
+    if (url.pathname === '/api' || url.pathname.startsWith('/api/')) return handleApi(url, env, ctx);
     if (url.pathname === '/' ) return home(url);
     if (url.pathname === '/privacy' || url.pathname === '/privacy/') return privacy();
     if (url.pathname === '/favicon.ico') return favicon(true);
