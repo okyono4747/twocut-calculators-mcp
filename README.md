@@ -1,4 +1,6 @@
 # TwoCut Calculators MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-okyono4747-twocut-calculators-mcp-e09414ee/badge.svg)](https://www.tensorblock.co/mcp/servers/github-okyono4747-twocut-calculators-mcp-e09414ee)
+
 
 [![okyono4747/twocut-calculators-mcp MCP server](https://glama.ai/mcp/servers/okyono4747/twocut-calculators-mcp/badges/score.svg)](https://glama.ai/mcp/servers/okyono4747/twocut-calculators-mcp)
 
